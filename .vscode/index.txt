@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Ouysk Student Hub</title>
+   </head>
+      <style>
+         body {
+            margin: 0;
+            font-family:Arial, sans-serif;
+         }
+
+         /* 2. Red-orange header container*/
+         .orange-header {
+            background-color:#f25244;
+            color: white;
+            display:flex;
+            align-items:center;
+            justify-content: space-between;
+            padding: 12px 30px;
+         }
+      </style>
+
+<body>
+   <!--Top Bar-->
+   
+   <!--Logo, Search, and Menu-->
+   <div class="orange-header">
+      <h1>Ouyak</h1>
+   
+      <div>
+         <input type="text" placeholder="Search textbook, subjects, or past exams...">
+         <button>Search</button>
+      </div>
+
+      <p>
+         <a href="index.html">Home</a>
+         <a href="text.html">Textbooks</a>
+         <a href="notes.html">Study Notes</a>
+      </p>
+   </div>
+   <hr
+
